@@ -4,3 +4,7 @@ Welcome to the UITest wiki!
 2020.3.15
 
 阻尼布局，适配Scrollview，RecycleView，SwipeRefresh
+
+220.3.16
+
+ViewDragHelper,商品详情页上滑（与NestedScrollView冲突），左滑动删除Recycleview
